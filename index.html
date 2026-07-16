@@ -6,10 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <style>
-/*
-  Фон и типографика как в приложении (Colors.swift):
-  systemBackground = rgb(20,20,22), label ≈ 78% белого, акцент = #ff9500
-*/
 :root{
   color-scheme: dark;
   --bg-app: #141416;
@@ -30,34 +26,13 @@ body{
   background:var(--bg-app);
 }
 
-h1,h2{
-  margin-top:1.8em;
-  color:var(--text-heading);
-}
-
-a{
-  color:var(--accent);
-}
-
-.meta{
-  color:var(--text-secondary);
-  font-size:0.9rem;
-}
-
-.lang{
-  text-transform:uppercase;
-  letter-spacing:0.15em;
-  font-size:0.8rem;
-  color:var(--text-secondary);
-}
-
-hr{
-  margin:3em 0;
-  border:none;
-  border-top:1px solid var(--divider);
-}
+h1,h2{ margin-top:1.8em; color:var(--text-heading); }
+a{ color:var(--accent); }
+.meta{ color:var(--text-secondary); font-size:0.9rem; }
+.lang{ text-transform:uppercase; letter-spacing:0.15em; font-size:0.8rem; color:var(--text-secondary); }
+hr{ margin:3em 0; border:none; border-top:1px solid var(--divider); }
+ul{ padding-left:1.2em; }
 </style>
-
 </head>
 <body>
 
@@ -66,103 +41,116 @@ hr{
 <h1>Privacy Policy for “Shape Tracker”</h1>
 
 <p class="meta">
-Last updated: March 1, 2026<br>
-Developer: Galiev Alexey Yurievich
+Last updated: July 16, 2026<br>
+Developer: Galiev Alexey Yurievich<br>
+Contact: <a href="mailto:alexeygalievv@gmail.com">alexeygalievv@gmail.com</a>
 </p>
 
 <p>
-This Privacy Policy explains what data is processed in the Shape Tracker mobile application (“App”) and how it is used and protected.
+This Privacy Policy describes how the Shape Tracker mobile application (“App”) processes personal data.
+By using the App, you acknowledge that you have read this Policy.
 </p>
 
-<h2>1. General</h2>
-
+<h2>1. Overview</h2>
 <p>
-Shape Tracker is a workout diary designed to track workouts, body measurements and progress, and to calculate an approximate nutrition plan.
-</p>
-
-<p>
-We aim to minimize the collection of personal data and store all information locally on your device whenever possible.
-</p>
-
-<p>
-By using the App, you acknowledge that you have read this Privacy Policy and agree to its terms.
+Shape Tracker is a workout diary with optional cloud sync, AI-generated training plans (Pro), and progress tracking.
+We aim to collect only the data needed to provide these features.
 </p>
 
 <h2>2. Data we process</h2>
-
-<p>The App may store the following information:</p>
-
+<p>Depending on how you use the App, we may process:</p>
 <ul>
-<li>Profile data (name or nickname, age, gender, height, weight, activity level)</li>
-<li>Workout information (exercises, sets, weight, repetitions, notes)</li>
-<li>Body measurements</li>
-<li>Progress photos added by the user</li>
-<li>Custom exercises and goals</li>
+<li><strong>Account data</strong> — email address and authentication identifiers when you sign in with email/password or Sign in with Apple (via Firebase Authentication).</li>
+<li><strong>Profile data</strong> — name or nickname, age, gender, height, weight, activity level, training preferences.</li>
+<li><strong>Workout data</strong> — exercises, sets, weight, repetitions, duration, notes.</li>
+<li><strong>Body measurements and goals</strong>.</li>
+<li><strong>Progress photos</strong> — images you add; photo files stay on your device unless you explicitly enable cloud backup of metadata.</li>
+<li><strong>Weekly training plan</strong> — exercises and schedule generated or edited by you.</li>
+<li><strong>Questionnaire answers for AI plans</strong> — goals, experience, injuries/limitations, equipment, session duration, and similar preferences sent when you request plan generation.</li>
+<li><strong>Subscription status</strong> — whether ShapeTracker Pro is active on your Apple ID (processed by Apple; we do not receive payment card details).</li>
+<li><strong>Technical data</strong> — app version, platform, anonymous request identifiers when calling our plan-generation server.</li>
 </ul>
 
-<p>
-This information is used only to provide the core functionality of the App.
-</p>
-
-<h2>3. Data storage</h2>
-
-<p>
-All data is stored locally on your device.
-</p>
-
-<p>
-The App does not send personal data to the developer or third parties and does not use analytics or tracking services.
-</p>
-
-<p>
-The App does not track users across apps or websites.
-</p>
-
-<h2>4. Device permissions</h2>
-
-<p>The App may request access to:</p>
-
+<h2>3. How data is stored</h2>
 <ul>
-<li><strong>Photos / Camera</strong> — only to allow you to add progress photos.</li>
+<li><strong>On your device</strong> — workouts, profile, measurements, and photos are stored locally so the App works offline.</li>
+<li><strong>In the cloud (optional)</strong> — if you sign in and verify your account, data may sync to Google Firebase (Firestore) under your user ID so you can access it on another device signed into the same account.</li>
+<li><strong>On our backend</strong> — when you use AI plan generation, questionnaire parameters and profile context are sent to our server to build your plan. We do not upload your full workout history for this feature unless required to provide the service.</li>
 </ul>
 
+<h2>4. Third-party services</h2>
+<p>We use the following categories of processors:</p>
+<ul>
+<li><strong>Google Firebase</strong> (Authentication, Firestore) — account sign-in and cloud sync. Privacy: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+<li><strong>Apple</strong> — Sign in with Apple, App Store subscriptions, and in-app purchases. We do not receive your payment card number.</li>
+<li><strong>AI providers</strong> — our server may send anonymized or pseudonymized plan parameters (goals, injuries, experience, equipment) to a large-language-model provider to generate training plan text. We do not intentionally send progress photos through this pipeline.</li>
+</ul>
 <p>
-Images remain stored on your device and are not transmitted to the developer.
+The App does not use third-party advertising or cross-app tracking for ads.
+We do not sell your personal data.
 </p>
 
-<h2>5. Data deletion</h2>
-
-<p>You may delete data in the following ways:</p>
-
+<h2>5. Why we use data</h2>
 <ul>
-<li>Delete individual workouts or measurements in the App</li>
-<li>Reset data in Settings (if available)</li>
-<li>Delete the App from your device</li>
+<li>Provide core diary, statistics, and reminders.</li>
+<li>Sync your data across devices when you are signed in.</li>
+<li>Generate and adapt AI training plans (Pro).</li>
+<li>Validate subscriptions and unlock Pro features.</li>
+<li>Improve reliability and fix errors (minimal technical logs on the server).</li>
 </ul>
 
-<h2>6. Children</h2>
+<h2>6. Device permissions</h2>
+<ul>
+<li><strong>Photos / Camera</strong> — only to add progress photos you choose.</li>
+<li><strong>Notifications</strong> — optional workout reminders if you enable them.</li>
+</ul>
 
+<h2>7. Account, subscription, and sign-in</h2>
 <p>
-The App is not directed to children under the age of 13 and does not knowingly collect personal information from children.
+Purchasing ShapeTracker Pro requires an App account in the App (email or Sign in with Apple).
+Subscription billing is handled entirely by Apple.
+Restore Purchases uses your Apple ID transaction history via StoreKit.
 </p>
 
-<h2>7. Changes to this policy</h2>
-
+<h2>8. Data deletion</h2>
+<p>You can delete data as follows:</p>
+<ul>
+<li>Delete individual workouts, measurements, or photos in the App.</li>
+<li>Use <strong>Reset All Data</strong> in Settings to erase local data.</li>
+<li>When signed in, choose to <strong>delete your account</strong> — this removes your Firebase account and cloud data associated with your user ID.</li>
+<li>Uninstalling the App removes local data from the device.</li>
+</ul>
 <p>
-This Privacy Policy may be updated from time to time. The updated version will be published at this address.
+Deleting your account does not automatically cancel an App Store subscription — manage or cancel it in iOS Settings → Apple ID → Subscriptions.
 </p>
 
-<h2>8. Contact</h2>
-
+<h2>9. Children</h2>
 <p>
-If you have any questions regarding privacy or data protection, contact:
+The App is not directed to children under 13, and we do not knowingly collect personal information from children under 13.
 </p>
 
+<h2>10. Security and retention</h2>
 <p>
-Email: <a href="mailto:alexeygalievv@gmail.com">alexeygalievv@gmail.com</a>
+We use industry-standard measures through Firebase and HTTPS for data in transit.
+Cloud data is kept while your account exists or until you delete it.
+Server logs for plan generation are retained only as long as needed for operations and abuse prevention.
 </p>
 
-<hr>
+<h2>11. Your rights</h2>
+<p>
+Depending on your jurisdiction, you may have the right to access, correct, or delete your data, or object to certain processing.
+Contact us at the email below — we will respond within a reasonable time.
+</p>
+
+<h2>12. Changes</h2>
+<p>
+We may update this Policy. The current version is always published at this URL.
+Continued use after changes means you accept the updated Policy.
+</p>
+
+<h2>13. Contact</h2>
+<p>Email: <a href="mailto:alexeygalievv@gmail.com">alexeygalievv@gmail.com</a></p>
+<p>Terms of Use: <a href="terms.html">terms.html</a></p>
 
 </body>
 </html>
