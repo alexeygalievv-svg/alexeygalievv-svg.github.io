@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florva — предзаказ со скидкой 20%</title>
+<meta name="claude:search" content="Лендинг мобильного приложения Florva для ухода за комнатными растениями. Посетитель читает о функциях, смотрит экраны прототипа и оформляет предзаказ подписки со скидкой 20%, выбирая тариф и оставляя почту. Тёмно-зелёная первая секция с телефонами, светлые карточки тарифов, всплывающая форма.">
+<style>
+@font-face{font-family:"Lora";src:url("fonts/Lora.ttf") format("truetype");font-weight:400 700}
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat.ttf") format("truetype");font-weight:300 800}
+:root{--forest:#13241B;--forest2:#1F4D36;--green:#2E6B45;--sage:#A8D5BA;--mint:#EAF3EC;--cream:#F7F8F3;--txt:#1E2A23;--grey:#5E6B63}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Montserrat",system-ui,sans-serif;color:var(--txt);background:var(--cream);line-height:1.55}
+h1,h2,h3,.serif{font-family:"Lora",Georgia,serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+/* header */
+header{position:absolute;top:0;left:0;right:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:"Lora",serif;font-weight:700;font-size:24px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.navcta{color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:1px solid rgba(255,255,255,.35);padding:9px 18px;border-radius:999px}
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 75% 30%,#24563d 0%,var(--forest) 60%);color:#fff;padding:130px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(168,213,186,.15);color:var(--sage);border:1px solid rgba(168,213,186,.35);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.badge b{background:var(--sage);color:var(--forest);padding:2px 8px;border-radius:999px}
+.hero h1{font-size:56px;line-height:1.08;margin:22px 0 18px;font-weight:700}
+.hero h1 em{font-style:italic;color:var(--sage);font-weight:500}
+.hero p.lead{font-size:18px;color:#C9D8CF;max-width:520px}
+.cta-row{display:flex;gap:14px;align-items:center;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--sage);color:var(--forest);font-weight:700;font-size:16px;padding:16px 30px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 10px 30px rgba(168,213,186,.25);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.dark{background:var(--forest2);color:#fff;box-shadow:none}
+.muted{font-size:13px;color:#9FB3A7}
+.phones{position:relative;height:560px}
+.phones img{position:absolute;width:250px;border-radius:34px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.phones .p1{right:150px;top:30px;transform:rotate(-6deg)}
+.phones .p2{right:0;top:0;transform:rotate(5deg)}
+/* stats strip */
+.strip{background:var(--forest2);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 28px}
+.strip .n{font-family:"Lora",serif;font-size:36px;font-weight:700;color:var(--sage)}
+.strip .t{font-size:14px;color:#D5E3DA}
+/* sections */
+section{padding:90px 0}
+.kicker{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:40px;line-height:1.15;margin:10px 0 16px}
+.sub{color:var(--grey);font-size:17px;max-width:640px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 8px 28px rgba(19,36,27,.07)}
+.ic{width:48px;height:48px;border-radius:50%;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:24px;height:24px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{color:var(--grey);font-size:15px}
+.soon{display:inline-block;font-size:11px;font-weight:700;color:#8a6d00;background:#FFF4C9;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+/* showcase */
+.show{background:var(--mint)}
+.show .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.shots{display:flex;gap:18px;justify-content:center}
+.shots img{width:210px;border-radius:28px;box-shadow:0 20px 44px rgba(19,36,27,.18)}
+.shots img:nth-child(2){margin-top:50px}
+ul.check{list-style:none;margin-top:22px}
+ul.check li{padding-left:34px;position:relative;margin:12px 0;font-size:16px}
+ul.check li:before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--green) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l5 5L19 7'/></svg>") center/14px no-repeat}
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;align-items:stretch}
+.price{background:#fff;border-radius:24px;padding:32px;box-shadow:0 8px 28px rgba(19,36,27,.07);display:flex;flex-direction:column;position:relative}
+.price.best{background:var(--forest);color:#fff;transform:translateY(-10px);box-shadow:0 24px 50px rgba(19,36,27,.3)}
+.price .tag{position:absolute;top:-13px;left:32px;background:var(--sage);color:var(--forest);font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px}
+.price h3{font-size:22px}
+.price .old{text-decoration:line-through;color:#9aa69f;font-size:16px;margin-top:14px}
+.price .now{font-family:"Lora",serif;font-size:44px;font-weight:700;line-height:1.1}
+.price .now small{font-family:"Montserrat";font-size:15px;font-weight:500;color:var(--grey)}
+.price.best .now small{color:#b9cbbf}
+.price ul{list-style:none;margin:20px 0 26px;flex:1}
+.price li{font-size:14.5px;padding:7px 0;border-top:1px solid rgba(0,0,0,.06)}
+.price.best li{border-color:rgba(255,255,255,.1)}
+.price .btn{text-align:center}
+.price.free .btn{background:var(--mint);box-shadow:none}
+.note{margin-top:28px;text-align:center;color:var(--grey);font-size:14px}
+/* faq */
+.faq{max-width:780px;margin:40px auto 0}
+details{background:#fff;border-radius:16px;padding:20px 24px;margin:12px 0;box-shadow:0 4px 16px rgba(19,36,27,.05)}
+summary{font-weight:700;cursor:pointer;font-size:16px}
+details p{margin-top:10px;color:var(--grey)}
+/* final */
+.final{background:var(--forest);color:#fff;text-align:center;border-radius:32px;padding:64px 30px;margin:0 28px 80px}
+.final h2{color:#fff}
+.final p{color:#C9D8CF;margin-bottom:26px}
+footer{text-align:center;color:var(--grey);font-size:13px;padding:0 0 40px}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,20,15,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal.open{display:flex}
+.box{background:#fff;border-radius:26px;max-width:480px;width:100%;padding:32px;position:relative}
+.box h3{font-size:26px;margin-bottom:4px}
+.box .x{position:absolute;right:18px;top:14px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--grey)}
+.opt{display:flex;gap:12px;align-items:center;border:1.5px solid #E2E8E4;border-radius:14px;padding:13px 15px;margin:9px 0;cursor:pointer;font-size:15px}
+.opt input{accent-color:var(--green);width:18px;height:18px}
+.opt:has(input:checked){border-color:var(--green);background:var(--mint)}
+.opt .pr{margin-left:auto;font-weight:700;color:var(--green);white-space:nowrap}
+.box input[type=email]{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid #E2E8E4;font:inherit;margin:12px 0 16px}
+.box .btn{width:100%}
+.small{font-size:12.5px;color:var(--grey);margin-top:12px;text-align:center}
+.thanks{display:none;text-align:center}
+.thanks .big{font-size:54px}
+@media(max-width:900px){.hero .wrap,.show .wrap{grid-template-columns:1fr}.phones{height:440px}.feats,.prices,.strip .wrap{grid-template-columns:1fr}.hero h1{font-size:40px}.price.best{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#A8D5BA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11C12 7 9 4 4 4c0 5 3 7 8 7z" fill="#A8D5BA" fill-opacity=".35"/><path d="M12 13c0-4 3-7 8-7 0 5-3 7-8 7z" fill="#A8D5BA" fill-opacity=".35"/></svg>Florva</a>
+  <a class="navcta" href="#prices">Предзаказ −20%</a>
+</div></header>
+
+<section class="hero" style="padding-top:130px">
+  <div class="wrap">
+    <div>
+      <span class="badge"><b>−20%</b> предзаказ до запуска в App Store и RuStore</span>
+      <h1>Растения больше <em>не засохнут</em>, пока вы заняты</h1>
+      <p class="lead">Florva считает полив по виду растения, сезону, горшку и свету, вовремя напоминает и даёт ухаживать за цветами всей семьёй — на русском языке и с оплатой в рублях.</p>
+      <div class="cta-row">
+        <button class="btn" data-open>Оформить предзаказ</button>
+        <span class="muted">Деньги сейчас не списываются</span>
+      </div>
+    </div>
+    <div class="phones">
+      <img class="p1" src="img/homedark.png" alt="Главный экран Florva в тёмной теме">
+      <img class="p2" src="img/home.png" alt="Главный экран Florva">
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div><div class="n">87%</div><div class="t">владельцев растений забывают их поливать</div></div>
+  <div><div class="n">72%</div><div class="t">теряли растение за последний год</div></div>
+  <div><div class="n">74%</div><div class="t">не знают, сколько и как часто поливать</div></div>
+</div></div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Что умеет Florva</div>
+    <h2>Спокойный помощник для ваших цветов</h2>
+    <p class="sub">Добавьте растение за пару секунд — дальше приложение возьмёт расписание на себя.</p>
+    <div class="feats">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></svg></div><h3>Точный полив</h3><p>Интервал и объём воды с учётом вида, сезона, размера горшка, места и освещённости.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg></div><h3>Напоминания</h3><p>Уведомления, виджет и Live Activity на экране блокировки — не пропустите полив.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 15c3 0 6 1.8 6 5"/></svg></div><h3>Уход всей семьёй</h3><p>Общая группа, приглашение по ссылке и очередь: видно, кто поливает сегодня.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Вся коллекция</h3><p>Поиск и фильтры по виду, комнате и горшку. Сразу видно, кому нужен полив.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2"/><circle cx="12" cy="12" r="3.5"/></svg></div><h3>Диагностика по фото <span class="soon">скоро</span></h3><p>Сфотографируйте растение — AI подскажет, почему желтеют листья и что делать.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div><h3>История ухода</h3><p>Когда поливали, подкармливали и пересаживали — всё в одном месте.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="show">
+  <div class="wrap">
+    <div class="shots"><img src="img/coll.png" alt="Коллекция растений"><img src="img/group.png" alt="Совместный уход"></div>
+    <div>
+      <div class="kicker">Уже работает</div>
+      <h2>Это не макет — приложение уже на iPhone</h2>
+      <p class="sub">Мы проверяем его на своих растениях и готовим к запуску. Предзаказ поможет понять, сколько людей ждёт Florva.</p>
+      <ul class="check">
+        <li>Расчёт полива и кнопка «Полить»</li>
+        <li>Напоминания, виджет и Dynamic Island</li>
+        <li>Коллекция с поиском и фильтрами</li>
+        <li>Группы, приглашения и очередь полива</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <div class="kicker" style="text-align:center">Предзаказ</div>
+    <h2 style="text-align:center">Скидка 20% для первых пользователей</h2>
+    <p class="sub" style="text-align:center;margin:0 auto">Оставьте почту сейчас — при запуске пришлём промокод. Скидка действует на первый оплаченный период.</p>
+    <div class="prices">
+      <div class="price free">
+        <h3>Бесплатно</h3>
+        <div class="old" style="visibility:hidden">0</div>
+        <div class="now">0 ₽</div>
+        <ul><li>До 5 растений</li><li>Расчёт полива и напоминания</li><li>История ухода</li></ul>
+        <button class="btn" data-open data-plan="free">Хочу попробовать</button>
+      </div>
+      <div class="price best">
+        <span class="tag">Выгоднее всего</span>
+        <h3>Premium на год</h3>
+        <div class="old">999 ₽</div>
+        <div class="now">799 ₽ <small>/ год</small></div>
+        <ul><li>≈ 67 ₽ в месяц</li><li>Без ограничения растений</li><li>Группы и совместный уход</li><li>Диагностика по фото — сразу после выхода</li></ul>
+        <button class="btn" data-open data-plan="year">Предзаказ за 799 ₽</button>
+      </div>
+      <div class="price">
+        <h3>Premium на месяц</h3>
+        <div class="old">149 ₽</div>
+        <div class="now">119 ₽ <small>/ мес</small></div>
+        <ul><li>Все функции Premium</li><li>Можно отменить в любой момент</li><li>Скидка на первый месяц</li></ul>
+        <button class="btn dark" data-open data-plan="month">Предзаказ за 119 ₽</button>
+      </div>
+    </div>
+    <p class="note">Сейчас вы ничего не платите. Оплата — только после выхода приложения и только если решите оформить подписку.</p>
+
+    <div class="faq">
+      <details><summary>Когда выйдет приложение?</summary><p>Сейчас идёт закрытое тестирование на iPhone. Мы пришлём письмо в день запуска.</p></details>
+      <details><summary>Нужно ли платить сейчас?</summary><p>Нет. Предзаказ закрепляет скидку 20% за вашей почтой. Платить или нет, вы решите после запуска.</p></details>
+      <details><summary>Будет ли версия для Android?</summary><p>Да, Android и RuStore — следующий этап после выхода на iPhone.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <h2>Пусть растения живут долго</h2>
+  <p>Оформите предзаказ — и получите Florva со скидкой 20% в день запуска.</p>
+  <button class="btn" data-open>Оформить предзаказ</button>
+</div>
+<footer>Florva · студенческий стартап ДГТУ · 2026</footer>
+
+<div class="modal" id="modal">
+  <div class="box">
+    <button class="x" aria-label="Закрыть" data-close>×</button>
+    <form id="f">
+      <h3>Предзаказ Florva</h3>
+      <p class="sub" style="font-size:14px">Что вам подходит больше всего?</p>
+      <label class="opt"><input type="radio" name="plan" value="month" required> Подписка на месяц <span class="pr">119 ₽</span></label>
+      <label class="opt"><input type="radio" name="plan" value="year"> Подписка на год <span class="pr">799 ₽</span></label>
+      <label class="opt"><input type="radio" name="plan" value="trial"> Куплю, если понравится пробный период</label>
+      <label class="opt"><input type="radio" name="plan" value="free"> Буду пользоваться только бесплатной версией</label>
+      <input type="email" name="email" placeholder="Ваша почта для промокода" required>
+      <button class="btn" type="submit">Закрепить скидку 20%</button>
+      <p class="small">Деньги не списываются. Почту используем только для письма о запуске.</p>
+    </form>
+    <div class="thanks" id="thanks">
+      <div class="big">🌱</div>
+      <h3>Готово!</h3>
+      <p class="sub" style="margin:8px auto 0">Скидка 20% закреплена. Мы напишем вам, как только Florva выйдет.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const modal=document.getElementById('modal'),f=document.getElementById('f'),thanks=document.getElementById('thanks');
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{
+  const p=b.dataset.plan; if(p){const r=f.querySelector(`input[value="${p}"]`); if(r) r.checked=true;}
+  f.style.display='';thanks.style.display='none';modal.classList.add('open');
+}));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>modal.classList.remove('open')));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+// Сюда подключается приём заявок (например, Яндекс Форма или таблица). Сейчас заявка только показывает подтверждение.
+f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';thanks.style.display='block';});
+</script>
+</body>
+</html>
